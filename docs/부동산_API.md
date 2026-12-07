@@ -48,6 +48,10 @@
 - `GT` / `GTE` : > / >=
 - `LT` / `LTE` : < / <=
 
+- 요청 URL 예시
+
+    - `https://api.odcloud.kr/api/ApplyhomeInfoDetailSvc/v1/getAPTLttotPblancDetail?serviceKey=ef3c5b9a29f449293fe70fb28c1f46ce238c9a1d52abb5d2b01eef2edd9e3beb&page=1&perPage=10&cond[HOUSE_SECD::EQ]=01&cond[HOUSE_NM::LIKE]=힐스테이트`
+
 ---
 
 ## 요청 가능한 API 목록
